@@ -1,0 +1,1 @@
+gemini = genai.Client(api_key=userdata.get("GEMINI_API_KEY"))
